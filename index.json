@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-20T22:17:46Z",
+  "generatedAt": "2026-11-22T17:10:09Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -446,6 +446,34 @@
       "notes": "todo ok",
       "app": "0.1.65 (67)",
       "phone": "Nothing A059P",
+      "verified": false
+    },
+    {
+      "id": "velca-one-2023-800-368-landscape",
+      "name": "Velca One 2023",
+      "brand": "Velca",
+      "model": "One",
+      "years": "2023",
+      "tft": "800×368 landscape",
+      "modelId": "66660037",
+      "path": "setups/velca/velca-one-2023-800-368-landscape.mhp",
+      "sha256": "26ab7b2485cdb6bb61524064dc98d52f2dc73cd2b10aadc0182ab6c7e09cd356",
+      "bytes": 1124,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.73 (75)",
+      "phone": "OnePlus CPH2493",
       "verified": false
     },
     {
