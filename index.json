@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-25T11:38:11Z",
+  "generatedAt": "2026-11-27T16:30:23Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -446,6 +446,34 @@
       "notes": "todo ok",
       "app": "0.1.65 (67)",
       "phone": "Nothing A059P",
+      "verified": false
+    },
+    {
+      "id": "suzuki-gsxs1000gx-2026-864-320-landscape",
+      "name": "SUZUKI  GSXS1000GX+ 2026",
+      "brand": "SUZUKI",
+      "model": "GSXS1000GX+",
+      "years": "2026",
+      "tft": "864×320 landscape",
+      "modelId": "MYSPIN",
+      "path": "setups/suzuki/suzuki-gsxs1000gx-2026-864-320-landscape.mhp",
+      "sha256": "b9e5da047b894c1943d54c17e6bd285661a90a35514da896610d1824b6b2e879",
+      "bytes": 1153,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.78 (80)",
+      "phone": "samsung SM-S916B",
       "verified": false
     },
     {
