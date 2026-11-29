@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-27T16:30:53Z",
+  "generatedAt": "2026-11-29T15:03:32Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -28,6 +28,34 @@
       "notes": "",
       "app": "0.1.65 (67)",
       "phone": "samsung SM-S938B",
+      "verified": false
+    },
+    {
+      "id": "benelli-trk-702x-2024-800-480-landscape",
+      "name": "Benelli TRK 702 X 2024",
+      "brand": "Benelli",
+      "model": "Trk 702x",
+      "years": "2024",
+      "tft": "800×480 landscape",
+      "modelId": null,
+      "path": "setups/benelli/benelli-trk-702x-2024-800-480-landscape.mhp",
+      "sha256": "e83bd481b609fded6f87f571cca1715ce6851a5d7951041a0f5f76e723f4c2d5",
+      "bytes": 1144,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.80 (82)",
+      "phone": "Xiaomi 2512BPNDAG",
       "verified": false
     },
     {
