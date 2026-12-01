@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T15:03:32Z",
+  "generatedAt": "2026-12-01T08:14:04Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -56,6 +56,34 @@
       "notes": "",
       "app": "0.1.80 (82)",
       "phone": "Xiaomi 2512BPNDAG",
+      "verified": false
+    },
+    {
+      "id": "benelli-trk702x-2023-800-480-landscape",
+      "name": "Benelli TRK702X 2023",
+      "brand": "Benelli",
+      "model": "TRK702X",
+      "years": "2023",
+      "tft": "800×480 landscape",
+      "modelId": null,
+      "path": "setups/benelli/benelli-trk702x-2023-800-480-landscape.mhp",
+      "sha256": "caa23907e72dd35c3bbedc415cb3a0cbba6559c45f12a4fc9ef8976995bc9281",
+      "bytes": 1134,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.81 (83)",
+      "phone": "Xiaomi 2203129G",
       "verified": false
     },
     {
