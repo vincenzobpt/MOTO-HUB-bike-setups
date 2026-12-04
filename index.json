@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T08:14:04Z",
+  "generatedAt": "2026-12-04T19:24:35Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -586,6 +586,34 @@
       "notes": "",
       "app": "0.1.73 (75)",
       "phone": "OnePlus CPH2493",
+      "verified": false
+    },
+    {
+      "id": "voge-dsx900-2027-800-480-landscape",
+      "name": "Voge DSX900 2027",
+      "brand": "Voge",
+      "model": "DSX900",
+      "years": "2027",
+      "tft": "800×480 landscape",
+      "modelId": "37501",
+      "path": "setups/voge/voge-dsx900-2027-800-480-landscape.mhp",
+      "sha256": "cbe1a9b317c852d0f731f1753c778d8342bba26cf6b49082c33e5142f12d93a9",
+      "bytes": 1167,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": true,
+      "dashboardRef": "moto-hub-studio.twin-arc",
+      "author": "",
+      "notes": "COL",
+      "app": "0.1.83 (85)",
+      "phone": "samsung SM-S918B",
       "verified": false
     },
     {
