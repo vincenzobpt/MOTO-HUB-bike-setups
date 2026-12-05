@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T19:24:35Z",
+  "generatedAt": "2026-12-05T18:00:14Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -502,6 +502,34 @@
       "notes": "todo ok",
       "app": "0.1.65 (67)",
       "phone": "Nothing A059P",
+      "verified": false
+    },
+    {
+      "id": "qj-motor-srt800sx-new-2024-800-480-landscape",
+      "name": "QJ MOTOR SRT800SX NEW 2024",
+      "brand": "QJ MOTOR",
+      "model": "SRT800SX NEW",
+      "years": "2024",
+      "tft": "800×480 landscape",
+      "modelId": "37501",
+      "path": "setups/qj-motor/qj-motor-srt800sx-new-2024-800-480-landscape.mhp",
+      "sha256": "22c8c7b59adc28cd7ca825ce34471a202016460544b835c07a9edc9b16f6a245",
+      "bytes": 1143,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.84 (86)",
+      "phone": "Xiaomi 24094RAD4G",
       "verified": false
     },
     {
