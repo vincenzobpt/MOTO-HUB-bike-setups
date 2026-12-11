@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T18:00:14Z",
+  "generatedAt": "2026-12-11T17:29:08Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -250,62 +250,6 @@
       "notes": "Using Android Auto, margins optimized for easier reading on the panel and being able to see the time through Android Auto",
       "app": "0.1.65 (67)",
       "phone": "RugOne Xever 7",
-      "verified": false
-    },
-    {
-      "id": "keeway-keeway-xdv-180-2025",
-      "name": "Keeway xdv 180 2025",
-      "brand": "Keeway",
-      "model": "xdv 180",
-      "years": "2025",
-      "tft": "",
-      "modelId": null,
-      "path": "setups/keeway/keeway-keeway-xdv-180-2025.mhp",
-      "sha256": "310974c7b0fba18f7cb790dbe9ef04c95fd382752c4f12d45047d2a84013d7c5",
-      "bytes": 1071,
-      "sections": [
-        "connection",
-        "video",
-        "androidAuto",
-        "screen",
-        "link",
-        "handlebar",
-        "dashboard"
-      ],
-      "hasDashboard": false,
-      "dashboardRef": null,
-      "author": "",
-      "notes": "1",
-      "app": "0.1.65 (67)",
-      "phone": "vivo V2231",
-      "verified": false
-    },
-    {
-      "id": "keeway-xdv-180-2025",
-      "name": "Keeway XDV 180 2025",
-      "brand": "Keeway",
-      "model": "XDV 180",
-      "years": "2025",
-      "tft": "",
-      "modelId": null,
-      "path": "setups/keeway/keeway-xdv-180-2025.mhp",
-      "sha256": "141082f1769a6f5c78380481c0605a40f57a6208b933331a62d287745e522731",
-      "bytes": 1072,
-      "sections": [
-        "connection",
-        "video",
-        "androidAuto",
-        "screen",
-        "link",
-        "handlebar",
-        "dashboard"
-      ],
-      "hasDashboard": false,
-      "dashboardRef": null,
-      "author": "",
-      "notes": "",
-      "app": "0.1.65 (67)",
-      "phone": "vivo V2231",
       "verified": false
     },
     {
