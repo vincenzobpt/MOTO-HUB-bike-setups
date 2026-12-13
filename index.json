@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T17:29:08Z",
+  "generatedAt": "2026-12-13T18:50:53Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -250,6 +250,34 @@
       "notes": "Using Android Auto, margins optimized for easier reading on the panel and being able to see the time through Android Auto",
       "app": "0.1.65 (67)",
       "phone": "RugOne Xever 7",
+      "verified": false
+    },
+    {
+      "id": "keeway-xdv-125-evo-pro-2025",
+      "name": "Keeway  xdv 125 evo pro 2025",
+      "brand": "Keeway",
+      "model": "xdv 125 evo pro",
+      "years": "2025",
+      "tft": "",
+      "modelId": "40603",
+      "path": "setups/keeway/keeway-xdv-125-evo-pro-2025.mhp",
+      "sha256": "bca9539704c6e14c026053a08e3e4113eb19bba46ad30aacdccf7693fc8725f6",
+      "bytes": 1115,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.81 (83)",
+      "phone": "realme RMX5061",
       "verified": false
     },
     {
@@ -641,6 +669,34 @@
       "notes": "",
       "app": "0.1.67 (69)",
       "phone": "samsung SM-A245F",
+      "verified": false
+    },
+    {
+      "id": "zontes-x350-2023-800-480-landscape",
+      "name": "zontes x350 2023",
+      "brand": "Zontes",
+      "model": "x350",
+      "years": "2023",
+      "tft": "800×480 landscape",
+      "modelId": "34808",
+      "path": "setups/zontes/zontes-x350-2023-800-480-landscape.mhp",
+      "sha256": "fcbecd1d0ce99dd5d6b90fe7fffa2f00ac3dd99149db7a6d19a9c43ece65dd5b",
+      "bytes": 1121,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.85 (87)",
+      "phone": "motorola motorola edge 50 fusion",
       "verified": false
     }
   ]
