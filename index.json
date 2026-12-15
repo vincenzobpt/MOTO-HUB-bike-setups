@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T18:50:53Z",
+  "generatedAt": "2026-12-15T13:00:28Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -586,6 +586,34 @@
       "notes": "",
       "app": "0.1.73 (75)",
       "phone": "OnePlus CPH2493",
+      "verified": false
+    },
+    {
+      "id": "victory-bet-180-2027-800-608-landscape",
+      "name": "Victory  BET 180 2027",
+      "brand": "Victory",
+      "model": "BET 180",
+      "years": "2027",
+      "tft": "800×608 landscape",
+      "modelId": "40603",
+      "path": "setups/victory/victory-bet-180-2027-800-608-landscape.mhp",
+      "sha256": "6b48fbbe6b80915965797cd61bb49da289521eb31fcb17103c5b9408e2fa58d3",
+      "bytes": 1149,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "País Colombia",
+      "app": "0.1.90 (92)",
+      "phone": "motorola motorola razr 50 ultra",
       "verified": false
     },
     {
