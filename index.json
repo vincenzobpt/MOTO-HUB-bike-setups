@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T13:00:28Z",
+  "generatedAt": "2026-12-19T18:03:18Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -418,6 +418,34 @@
       "notes": "V2",
       "app": "0.1.72 (74)",
       "phone": "INFINIX Infinix X678B",
+      "verified": false
+    },
+    {
+      "id": "morbidelli-f352-2027",
+      "name": "morbidelli  f352  2027",
+      "brand": "Morbidelli",
+      "model": "f352",
+      "years": "2027",
+      "tft": "",
+      "modelId": "39907",
+      "path": "setups/morbidelli/morbidelli-f352-2027.mhp",
+      "sha256": "7e6cd49f1036af6257aaeb3aaffccd263076ff62c6221708f3755fce0c647a6b",
+      "bytes": 1114,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": true,
+      "dashboardRef": "moto-hub-studio.head-unit-drive",
+      "author": "",
+      "notes": "",
+      "app": "0.1.92 (94)",
+      "phone": "samsung SM-A546E",
       "verified": false
     },
     {
