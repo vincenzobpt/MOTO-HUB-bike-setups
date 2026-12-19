@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T18:03:18Z",
+  "generatedAt": "2026-12-19T18:03:52Z",
   "setups": [
     {
       "id": "arora-cp250-800-368-landscape",
@@ -502,6 +502,34 @@
       "notes": "todo ok",
       "app": "0.1.65 (67)",
       "phone": "Nothing A059P",
+      "verified": false
+    },
+    {
+      "id": "qj-fortress-2025-800-480-landscape",
+      "name": "qj fortress 2025",
+      "brand": "QJ",
+      "model": "fortress",
+      "years": "2025",
+      "tft": "800×480 landscape",
+      "modelId": "34808",
+      "path": "setups/qj/qj-fortress-2025-800-480-landscape.mhp",
+      "sha256": "f05f9305729b3e47715ed8364f6b9db8eedaa21c4b10a0dc126d4a5061dd0c57",
+      "bytes": 1117,
+      "sections": [
+        "connection",
+        "video",
+        "androidAuto",
+        "screen",
+        "link",
+        "handlebar",
+        "dashboard"
+      ],
+      "hasDashboard": false,
+      "dashboardRef": null,
+      "author": "",
+      "notes": "",
+      "app": "0.1.93 (95)",
+      "phone": "HONOR BRP-NX1",
       "verified": false
     },
     {
